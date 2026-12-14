@@ -1,2 +1,3 @@
 print("vvce mysore112")
-prnt("hi how are uou")
+print("hi how are you")
+print("hi")
